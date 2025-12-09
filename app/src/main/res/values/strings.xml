@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Inspiration App</string>
+    <string name="screen_title">Идеи для вдохновения</string>
+    <string name="subtitle">Маленькие дела, чтобы почувствовать прогресс</string>
+    <string name="empty_state">Список пуст — добавьте новые идеи.</string>
+</resources>
+
